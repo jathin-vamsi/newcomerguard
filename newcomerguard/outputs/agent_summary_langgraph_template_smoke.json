@@ -1,0 +1,15 @@
+{
+  "orchestration": "LangGraph",
+  "n_processed": 5,
+  "n_flagged": 5,
+  "n_messages": 5,
+  "n_escalated": 0,
+  "safety_passed_first_try": 1.0,
+  "avg_words": 40.8,
+  "max_mentor_load": 4,
+  "distinct_mentors": 2,
+  "llm": "none",
+  "threshold": 0.4099999999999999,
+  "churn_rate_flagged": 1.0,
+  "churn_rate_not_flagged": null
+}

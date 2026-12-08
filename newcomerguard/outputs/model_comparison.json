@@ -1,0 +1,39 @@
+{
+  "test_users": 3884,
+  "test_churn_rate": 0.9353759011328527,
+  "threshold_source": "validation-selected checkpoint threshold",
+  "models": {
+    "XGBoost + network features": {
+      "auc": 0.6857447720815061,
+      "pr_auc": 0.9605377579524301,
+      "f1": 0.966684434968017,
+      "precision": 0.9369671919400672,
+      "recall": 0.9983484723369116,
+      "accuracy": 0.935633367662204,
+      "threshold": 0.4099999999999999,
+      "balanced_accuracy": 0.5131184592760255,
+      "specificity": 0.027888446215139442,
+      "predicted_churn_pct": 99.66529351184346,
+      "brier": 0.23463062942028046,
+      "precision_at_20_pct": 0.963963963963964,
+      "recall_at_20_pct": 0.20616570327552985,
+      "lift_at_20_pct": 1.0305631808521982
+    },
+    "GraphSAGE": {
+      "auc": 0.67458709066843,
+      "pr_auc": 0.9619329335832432,
+      "f1": 0.9668044260765232,
+      "precision": 0.937435367114788,
+      "recall": 0.9980732177263969,
+      "accuracy": 0.935890834191555,
+      "threshold": 0.06,
+      "balanced_accuracy": 0.5169648957157881,
+      "specificity": 0.035856573705179286,
+      "predicted_churn_pct": 99.58805355303811,
+      "brier": 0.21544359697462462,
+      "precision_at_20_pct": 0.9742599742599742,
+      "recall_at_20_pct": 0.20836774015964768,
+      "lift_at_20_pct": 1.0415705312484833
+    }
+  }
+}

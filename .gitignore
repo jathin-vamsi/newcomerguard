@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Raw Stack Exchange dumps (large) -- download yourself (see README)
+newcomerguard/data/raw/*
+!newcomerguard/data/raw/.gitkeep
+
+# Deliverables that are not part of the public code project
+newcomerguard-private-docs/
+
+# Archives / Colab bundles
+*.zip
+*.7z
+*.tar.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+streamlit.log

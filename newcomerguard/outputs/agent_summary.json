@@ -1,0 +1,14 @@
+{
+  "n_processed": 5,
+  "n_flagged": 4,
+  "n_messages": 4,
+  "n_escalated": 0,
+  "safety_passed_first_try": 1.0,
+  "avg_words": 35.75,
+  "max_mentor_load": 3,
+  "distinct_mentors": 2,
+  "llm": "hf",
+  "threshold": 0.525106,
+  "churn_rate_flagged": 1.0,
+  "churn_rate_not_flagged": 1.0
+}

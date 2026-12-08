@@ -1,0 +1,39 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "evaluation_users": 1500,
+  "candidate_pool": 300,
+  "mentor_weights": {
+    "topic": 0.45,
+    "recip": 0.05,
+    "speed": 0.1,
+    "act": 0.4,
+    "load": 0.1
+  },
+  "results": {
+    "TF-IDF": {
+      "n_eval": 1500,
+      "n_answered": 1053,
+      "coverage": 0.798670465337132,
+      "hit@1": 0.13770180436847104,
+      "random_hit@1": 0.0032757652249732383,
+      "hit@3": 0.24881291547958215,
+      "random_hit@3": 0.009827295674919715,
+      "hit@10": 0.42830009496676164,
+      "random_hit@10": 0.03275765224973239,
+      "mrr": 0.22908928794606429
+    },
+    "MiniLM": {
+      "n_eval": 1500,
+      "n_answered": 1053,
+      "coverage": 0.798670465337132,
+      "hit@1": 0.13295346628679963,
+      "random_hit@1": 0.0032757652249732383,
+      "hit@3": 0.2459639126305793,
+      "random_hit@3": 0.009827295674919715,
+      "hit@10": 0.45014245014245013,
+      "random_hit@10": 0.03275765224973239,
+      "mrr": 0.2313028330300343
+    }
+  },
+  "elapsed_seconds": 46.33
+}

@@ -1,0 +1,18 @@
+{
+  "site": "datascience.stackexchange.com",
+  "n_users": 29308,
+  "n_events": 159318,
+  "n_edges_raw": 92857,
+  "n_newcomers": 19549,
+  "n_labeled": 19417,
+  "n_live": 132,
+  "churn_rate": 0.9075552351032601,
+  "start": "2014-05-13",
+  "end": "2024-03-31",
+  "split_counts": {
+    "train": 11650,
+    "test": 3884,
+    "val": 3883,
+    "live": 132
+  }
+}

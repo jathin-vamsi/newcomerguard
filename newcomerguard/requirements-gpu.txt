@@ -1,0 +1,10 @@
+# Optional GPU dependencies for the two heavy steps:
+#   s3b_graphsage.py  -> torch, torch_geometric
+#   s5_finetune.py    -> transformers, peft, accelerate, bitsandbytes
+-r requirements.txt
+torch
+torch_geometric
+transformers
+peft
+accelerate
+bitsandbytes

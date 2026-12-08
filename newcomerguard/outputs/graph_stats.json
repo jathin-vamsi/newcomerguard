@@ -1,0 +1,61 @@
+{
+  "nodes": 26823,
+  "edges": 71822,
+  "density": 9.982952089004932e-05,
+  "avg_degree": 4.441561346605525,
+  "largest_component": 25811,
+  "communities": 508,
+  "modularity": 0.5344974499312048,
+  "top_pagerank": [
+    {
+      "user": 64377,
+      "name": "Erwan",
+      "pagerank": 0.009485797983725373
+    },
+    {
+      "user": 14675,
+      "name": "noe",
+      "pagerank": 0.005874535389022935
+    },
+    {
+      "user": 836,
+      "name": "Neil Slater",
+      "pagerank": 0.005692988339795679
+    },
+    {
+      "user": 1330,
+      "name": "Brian Spiering",
+      "pagerank": 0.004937262565932338
+    },
+    {
+      "user": 45264,
+      "name": "n1k31t4",
+      "pagerank": 0.004452937680330981
+    },
+    {
+      "user": 924,
+      "name": "Has QUIT--Anony-Mousse",
+      "pagerank": 0.003420250342905695
+    },
+    {
+      "user": 8820,
+      "name": "Martin Thoma",
+      "pagerank": 0.0034136688024490724
+    },
+    {
+      "user": 28175,
+      "name": "Green Falcon",
+      "pagerank": 0.0033362507166193735
+    },
+    {
+      "user": 75157,
+      "name": "Oxbowerce",
+      "pagerank": 0.003144312227924215
+    },
+    {
+      "user": 71442,
+      "name": "Peter",
+      "pagerank": 0.002843054171370158
+    }
+  ]
+}
